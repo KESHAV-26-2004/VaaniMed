@@ -181,7 +181,7 @@ flowchart LR
 ### 🇮🇳 Multilingual Hindi / Hinglish Intake
 
 <p align="center">
-  <img src="assets/screenshots/04-hindi-intake.png" alt="Hindi Conversation Intake" width="850" />
+  <img src="assets/screenshots/04-hindi-intake.jpg" alt="Hindi Conversation Intake" width="850" />
 </p>
 
 ---
@@ -201,7 +201,7 @@ flowchart LR
 </p>
 
 <p align="center">
-  <img src="assets/screenshots/07-doctor-dossier.png" alt="Doctor Clinical Dossier" width="850" />
+  <img src="assets/screenshots/07-doctor-dossier.png" alt="Doctor Clinical Findings & Safety Flags" width="850" />
 </p>
 
 ---
