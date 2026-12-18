@@ -264,10 +264,12 @@ Evaluated across `164` structured test cases & live concurrency probes:
 
 # 👨‍💻 Author
 
-**Keshav Verma**  
+**Keshav Verma** *(Keshav)*  
 B.Tech Computer Science & Engineering, Bennett University  
 Full-Stack Developer & AI Engineer  
 🌐 Portfolio: [keshav-developer.vercel.app](https://keshav-developer.vercel.app/)  
+📖 Architecture Case Study: [keshav-developer.vercel.app/projects/vaanimed](https://keshav-developer.vercel.app/projects/vaanimed)  
+🏥 Related Project: [Clinic Management System](https://keshav-developer.vercel.app/projects/clinic-management-system)  
 🔗 LinkedIn: [linkedin.com/in/keshav262004](https://www.linkedin.com/in/keshav262004)  
 💻 GitHub: [@KESHAV-26-2004](https://github.com/KESHAV-26-2004)
 
